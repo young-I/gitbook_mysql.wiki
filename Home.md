@@ -16,6 +16,7 @@ _作者：Lan Gilfillan_
 1. 运行MySQL并存储数据的机器叫做mysql Server.
 2. 连接MySQL服务器命令：
    Linux： mysql -h hostname -u username -ppassword databasename
+
    windows:mysql -h hostname -u username -ppassword databasename
 
    -h, -u :后面可以有一个空格，也可以没有空格
@@ -26,6 +27,11 @@ _作者：Lan Gilfillan_
    也可以输入EXIT 或者按Ctrl+D
    注意：MySQL不区分大小写。
 
-
-
+### 创建一个表
+``mysql> CRATE TABLE sales_rep(``
+`emplyee_number INT,`
+`surname VARCHAR(40),`
+`first_name VARCHAR(30),`
+`commission TINYINT`
+``);``
 
