@@ -28,10 +28,10 @@ _作者：Lan Gilfillan_
    注意：MySQL不区分大小写。
 
 ### 创建一个表
-``mysql> CRATE TABLE sales_rep(``
- `emplyee_number INT,`
- `surname VARCHAR(40),`
- `first_name VARCHAR(30),`
- `commission TINYINT`
-``);``
+`mysql> CRATE TABLE sales_rep(`
+   `emplyee_number INT,`
+   `surname VARCHAR(40),`
+   `first_name VARCHAR(30),`
+   `commission TINYINT`
+`);`
 
