@@ -29,9 +29,9 @@ _作者：Lan Gilfillan_
 
 ### 创建一个表
 `mysql> CRATE TABLE sales_rep(`
-   &emsp;`emplyee_number INT,`
-   `surname VARCHAR(40),`
-   `first_name VARCHAR(30),`
-   `commission TINYINT`
+   &emsp;`emplyee_number INT,`  
+   `surname VARCHAR(40),`  
+   `first_name VARCHAR(30),`  
+   `commission TINYINT`  
 `);`
 
