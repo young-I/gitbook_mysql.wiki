@@ -12,5 +12,20 @@ _作者：Lan Gilfillan_
 2. 每一行包括一个单独的实体的数据，这叫做记录。行和记录是可互换的两个概念。
 3. 每一列包括与该记录相关的一项数据，叫做属性。属性和字段是可互换的两个概念。
 
+### 连接到MySQL Server
+1. 运行MySQL并存储数据的机器叫做mysql Server.
+2. 连接MySQL服务器命令：
+   Linux： mysql -h hostname -u username -ppassword databasename
+   windows:mysql -h hostname -u username -ppassword databasename
+
+   -h, -u :后面可以有一个空格，也可以没有空格
+　　-p : 后面没有空格
+   注意：输入命令比较安全的方法，在多用户环境中，只输入-p, 后面省略密码。当MySQL启动时，会提示你输入密码，此时输入密码，它不会出现在屏幕上，这就避免了有人看到你以纯文本输入的密码。
+3. 断开连接
+   mysql> QUIT
+   也可以输入EXIT 或者按Ctrl+D
+   注意：MySQL不区分大小写。
+
+
 
 
