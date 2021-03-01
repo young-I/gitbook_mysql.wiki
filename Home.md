@@ -56,6 +56,8 @@ mysql> insert info sales_rep (employee_number, surname, first_name, commission )
 (2, 'Gord', 'Charlene', 15) ,  
 (3, 'Serote', 'Mike', 10) ,  
 
+4. 用load data从文本文件插入大量数据
+mysql> load data local infile "sales_rep.sql" into table sales_rep;
 
 
 
