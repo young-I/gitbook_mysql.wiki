@@ -37,3 +37,14 @@ _作者：Lan Gilfillan_
 
 &emsp; 注意：不要忘记行末尾的分号，所有的mysql 命令必须以分号结束。如果忘记了分号，又按了回车，只需要再按一次回车键之前添加分号。MySQL可以接受多行命令。
 
+### 常用myql命令
+1. >show tables;
+列出数据库中现有的表
+
+2. > describe table_name
+检查表的结构
+![](C:\Users\yangaifang\Pictures\1.png)
+
+3. 
+
+
