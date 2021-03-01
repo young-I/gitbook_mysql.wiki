@@ -45,6 +45,18 @@ _作者：Lan Gilfillan_
 检查表的结构
 ![](C:\Users\yangaifang\Pictures\1.png)
 
-3. 
+3. > insert info sales_rep(employee_number, surname, first_name, commission ) values(1, 'Rive', 'Sol', 10);  
+向表中添加新记录
+注意：字符串字段（VARCHAR）的值要用单引号括起来。
+
+在一个insert语句中添加记录
+可以使用一个便捷的方法，就是在一个insert语句中输入所欲的数据，每一条记录用逗号分隔
+mysql> insert info sales_rep (employee_number, surname, first_name, commission ) values  
+(1, 'Rive', 'Sol', 10) ,  
+(2, 'Gord', 'Charlene', 15) ,  
+(3, 'Serote', 'Mike', 10) ,  
+
+
+
 
 
